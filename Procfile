@@ -1,1 +1,1 @@
-web: fastapi run src/app.py
+web: fastapi run --port $PORT src/app.py
